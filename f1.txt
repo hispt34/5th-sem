@@ -2,4 +2,7 @@ hello
 bye
 happy
 artifical intelligence
+now i am adding the send image feature
+now i am first time adding the sending video feature
 
+adding image feature
